@@ -48,7 +48,6 @@ export default function Home(){
   const servicioObj=servicios.find(s=>s.nombre===servicioSel)
   const precioMostrado=servicioObj?(tipo==='Adulto'?servicioObj.precio_adulto:servicioObj.precio_nino):0
   return (<div style={{background:'#050505',color:'white',minHeight:'100vh',padding:'12px 10px 40px',fontFamily:'Georgia, serif'}}><div style={{maxWidth:580,margin:'0 auto',border:'1px solid #2a2a2a',borderRadius:22,padding:'22px 18px 28px',background:'radial-gradient(ellipse at top, #1a0033 0%, #0a0a0a 65%, #050505 100%)'}}>
-  <p style={{textAlign:'center',fontSize:10,background:'red',padding:8}}>URL: {process.env.NEXT_PUBLIC_SUPABASE_URL}</p>
   <div style={{textAlign:'center'}}><div style={{fontSize:22,color:'#B366FF'}}>✦</div><div style={{fontSize:14,letterSpacing:'0.3em',marginTop:8}}>ZENIT</div><h1 style={{fontSize:42,letterSpacing:'0.15em',margin:'4px 0',color:'#B366FF',lineHeight:1}}>BARBER CLUB</h1><div style={{display:'flex',alignItems:'center',gap:14,justifyContent:'center'}}><div style={{height:1,background:'#B366FF',flex:1,maxWidth:90}}/><div style={{fontSize:12,letterSpacing:'0.4em'}}>ERIKA</div><div style={{height:1,background:'#B366FF',flex:1,maxWidth:90}}/></div><p style={{fontSize:11,opacity:0.6,letterSpacing:2}}>AGENDADOR DE CITAS</p></div>
   {mensaje && <p style={{textAlign:'center',marginTop:14,background:'#222',padding:10,borderRadius:10,fontFamily:'sans-serif',fontSize:14}}>{mensaje}</p>}
   {!modoBarbero && (<div style={{marginTop:20}}>
